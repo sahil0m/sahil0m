@@ -1,171 +1,77 @@
-<!-- ============ HEADER BANNER ============ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Sahil%20Dewani&fontSize=70&fontColor=ffffff&fontAlignY=38&desc=AI%20Research%20Engineer%20%E2%80%A2%20LLM%20Systems%20%E2%80%A2%20Computer%20Vision%20%E2%80%A2%20B.Tech%20CSE&descAlignY=58&descSize=20&animation=fadeIn" width="100%" />
-</p>
-
-<!-- ============ TYPING ANIMATION ============ -->
-<p align="center">
-  <a href="https://github.com/sahil0m">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=650&lines=AI+Research+Intern+%40+WESEE%2C+Ministry+of+Defence;Building+Long-Term+Memory+for+LLM+Agents;RAG+%E2%80%A2+Information+Retrieval+%E2%80%A2+NLP;Underwater+Mine+Detection+with+Sonar+%2B+RT-DETR;%F0%9F%8F%86+Winner+-+Centific+Premier+Hackathon+2.0" alt="Typing SVG" />
-  </a>
+  <img src="./assets/banner.svg" width="100%" alt="Sahil Dewani — I build AI systems that remember, retrieve & see" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sahil0m&label=Profile%20Views&color=0e75b6&style=flat" alt="profile views" />
+  <b>AI Research Intern @ WESEE, Ministry of Defence (Govt. of India)</b> · B.Tech CSE @ BML Munjal University<br/>
+  🏆 Winner, Centific Premier Hackathon 2.0 (AI Research Engineering)
 </p>
 
----
-
-## 💫 About Me
-
-<table align="center"><tr><td>
-
-```python
-class SahilDewani:
-    def __init__(self):
-        self.education   = "B.Tech CSE @ BML Munjal University (CGPA 8.0)"
-        self.location    = "Gurugram, India 🇮🇳"
-        self.current     = "AI Research Intern @ WESEE, Ministry of Defence"
-        self.previous    = ["AI Research Intern @ MetaInfoSci, BMU",
-                            "Full Stack Developer Intern @ BCS Infallible Technology"]
-        self.focus       = ["LLM Agents & Memory Systems",
-                            "Retrieval-Augmented Generation (RAG)",
-                            "Computer Vision & Object Detection",
-                            "Human-in-the-Loop / Active Learning"]
-        self.achievement = "🏆 Winner - Centific Premier Hackathon 2.0"
-
-    def say_hi(self):
-        return "Let's build intelligent systems that actually work 🚀"
-```
-
-</td></tr></table>
-
----
-
-## 🚀 Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🧩 [SPARC-LTM](https://github.com/sahil0m/Centific-Hackathon)
-**🏆 Hackathon-winning long-horizon memory system for LLM agents**
-
-Salience-aware retention, contradiction reconciliation, provenance tracking and a 4-layer memory lifecycle: *Active → Compressed → Archived → Forgotten*.
-
-`Python` `LangChain` `FAISS` `BM25` `SQLite` `Transformers`
-
-</td>
-<td width="50%" valign="top">
-
-### 🌊 [Underwater Mine Detection](https://github.com/sahil0m/Mine-Detection)
-**AI pipeline for Side-Scan Sonar imagery (defence)**
-
-Detects MILCO and NOMBO objects with RT-DETR. Leak-free scene-level 5-fold CV, synthetic augmentation and a human-in-the-loop continual learning loop.
-
-`PyTorch` `RT-DETR` `OpenCV` `Active Learning`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📚 MetaInfoSci SDG Classifier
-**Research intelligence engine for scientific literature**
-
-Automated SDG mapping, Boolean-query candidate generation with LLM validation, claim extraction, evidence verification and hybrid retrieval (BM25 + dense).
-
-`Django` `React` `NLP` `LLMs` `IR`
-
-</td>
-<td width="50%" valign="top">
-
-### 💬 WhatsApp Automation Platform
-**Built during my internship at BCS Infallible Technology**
-
-REST APIs plus the WhatsApp Cloud API for automated media messaging and multilingual templates, with a dashboard for bulk CSV sends.
-
-`Node.js` `Express` `React` `MongoDB`
-
-</td>
-</tr>
-</table>
-
----
-
-## ⚡ Tech Stack
-
-<h4 align="center">Languages</h4>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,c,java,js,ts&perline=10" />
-</p>
-
-<h4 align="center">AI / ML / LLMs</h4>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&perline=10" />
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
-  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
-  <img src="https://img.shields.io/badge/CrewAI-FF5A50?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge&logo=meta&logoColor=white" />
-  <img src="https://img.shields.io/badge/YOLOv8-111F68?style=for-the-badge&logo=yolo&logoColor=white" />
-  <img src="https://img.shields.io/badge/RT--DETR-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-</p>
-
-<h4 align="center">Web & Backend</h4>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nodejs,express,django,html,css,mongodb,firebase&perline=10" />
-</p>
-
-<h4 align="center">Tools & Cloud</h4>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,docker,postman,aws,vercel,mysql,vscode&perline=10" />
+  <a href="https://www.linkedin.com/in/sahil-dewani"><img src="https://img.shields.io/badge/-LinkedIn-0b2233?style=flat-square&logo=linkedin&logoColor=2ee6c5" /></a>
+  <a href="mailto:sahildewani75@gmail.com"><img src="https://img.shields.io/badge/-Email-0b2233?style=flat-square&logo=gmail&logoColor=2ee6c5" /></a>
+  <img src="https://img.shields.io/badge/open%20to-research%20collabs%20%C2%B7%20AI%20roles-0b2233?style=flat-square&labelColor=050b14&color=0b2233" />
 </p>
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=sahil0m&theme=tokyonight&hide_border=true&background=0D1117" alt="streak" />
-</p>
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sahil0m&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sahil0m&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-</p>
-
-## 📈 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sahil0m&bg_color=0D1117&color=36BCF7&line=36BCF7&point=FFFFFF&area=true&hide_border=true" width="100%" />
-</p>
-
----
-
-## 🏅 Achievements & Certifications
+### 🛰️ Right now
 
 | | |
 |---|---|
-| 🏆 **Winner**, Centific Premier Hackathon 2.0 (AI Research Engineering) | 🤖 Generative AI with LLMs, DeepLearning.AI & AWS |
-| 🎓 AI & ML Workshop, IIT Roorkee | ⚡ AI Upskilling Certificate, Qualcomm Academy |
-| 📊 Google Data Analytics, Google | 💻 C/C++ & DSA with C++, Mittal Computer Education |
+| 🔬 **Researching** | Applied AI for defence systems at WESEE |
+| 🧠 **Building** | Long-horizon memory for LLM agents: what to keep, compress and forget |
+| 🌊 **Iterating** | Human-in-the-loop sonar detection that improves from expert feedback |
+| 📖 **Reading** | Agent memory, retrieval evaluation, active learning |
 
 ---
 
-## 🌐 Connect With Me
+### 🧪 The Lab
+
+> Things I've built, ranked by how much they taught me.
+
+| Project | The one-line idea | Status |
+|---|---|---|
+| **[SPARC-LTM](https://github.com/sahil0m/Centific-Hackathon)** | LLM agents forget like humans. This one decides what's worth remembering, using salience scoring, contradiction reconciliation and a 4-state lifecycle (*Active → Compressed → Archived → Forgotten*). | 🏆 Hackathon winner |
+| **[Mine-Detection](https://github.com/sahil0m/Mine-Detection)** | Finding MILCO and NOMBO mines in side-scan sonar with RT-DETR. Evaluated leak-free at scene level with 5-fold CV, then improved by an expert-in-the-loop. | 🟢 Active research |
+| **SDG Evidence Engine** | Maps scientific papers to UN SDGs. Boolean retrieval proposes, an LLM verifies, and claims are extracted and checked against evidence. | ✅ Shipped @ MetaInfoSci |
+| **WhatsApp Automation** | Multilingual template messaging at scale on the WhatsApp Cloud API, with a CSV bulk-send dashboard. | ✅ Shipped @ BCS Infallible |
+
+---
+
+### 🧭 How I build
+
+```text
+01  Honest numbers > impressive numbers   → leak-free splits, cross-validation, robustness tests
+02  Humans stay in the loop               → models that learn from the experts using them
+03  End-to-end or it didn't happen        → data → model → API → UI → deployed
+```
+
+---
+
+### 🧰 Toolkit
+
+| | |
+|---|---|
+| **Research** | ![PyTorch](https://img.shields.io/badge/PyTorch-050b14?style=flat-square&logo=pytorch) ![Transformers](https://img.shields.io/badge/Transformers-050b14?style=flat-square&logo=huggingface) ![LangChain](https://img.shields.io/badge/LangChain-050b14?style=flat-square&logo=langchain) ![LangGraph](https://img.shields.io/badge/LangGraph-050b14?style=flat-square&logo=langchain) ![CrewAI](https://img.shields.io/badge/CrewAI-050b14?style=flat-square) ![FAISS](https://img.shields.io/badge/FAISS-050b14?style=flat-square&logo=meta) ![OpenCV](https://img.shields.io/badge/OpenCV-050b14?style=flat-square&logo=opencv) ![YOLO](https://img.shields.io/badge/YOLOv8-050b14?style=flat-square&logo=yolo) ![scikit-learn](https://img.shields.io/badge/scikit--learn-050b14?style=flat-square&logo=scikitlearn) |
+| **Build** | ![Python](https://img.shields.io/badge/Python-050b14?style=flat-square&logo=python) ![TypeScript](https://img.shields.io/badge/TypeScript-050b14?style=flat-square&logo=typescript) ![C++](https://img.shields.io/badge/C++-050b14?style=flat-square&logo=cplusplus) ![React](https://img.shields.io/badge/React-050b14?style=flat-square&logo=react) ![Node.js](https://img.shields.io/badge/Node.js-050b14?style=flat-square&logo=nodedotjs) ![Django](https://img.shields.io/badge/Django-050b14?style=flat-square&logo=django) ![MongoDB](https://img.shields.io/badge/MongoDB-050b14?style=flat-square&logo=mongodb) ![SQL](https://img.shields.io/badge/SQL-050b14?style=flat-square&logo=postgresql) |
+| **Ship** | ![Docker](https://img.shields.io/badge/Docker-050b14?style=flat-square&logo=docker) ![AWS](https://img.shields.io/badge/AWS-050b14?style=flat-square&logo=amazonwebservices) ![Vercel](https://img.shields.io/badge/Vercel-050b14?style=flat-square&logo=vercel) ![Render](https://img.shields.io/badge/Render-050b14?style=flat-square&logo=render) ![Railway](https://img.shields.io/badge/Railway-050b14?style=flat-square&logo=railway) ![Firebase](https://img.shields.io/badge/Firebase-050b14?style=flat-square&logo=firebase) |
+
+---
+
+### 📡 Signal
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sahil-dewani"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:sahildewani75@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://github.com/sahil0m"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <img src="./profile-3d-contrib/profile-night-green.svg" width="100%" alt="3D contribution graph" />
 </p>
 
-<!-- ============ FOOTER WAVE ============ -->
+**Latest activity** <sub>(auto-updated)</sub>
+
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
+
+---
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" />
+  <sub><code>// this profile updates itself daily via GitHub Actions · last ping from Gurugram, India</code></sub>
 </p>
